@@ -1,0 +1,68 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form name="Job Employment" action="send.php" method="post">
+        <table width="500" border="1" cellpadding="2" bordercolor="black">
+            <tr>
+                <td>Employment Application Form</td>
+                <td><p><em>Please Fill the Employment Application Form</em></p></td>
+            </tr>
+            <tr>
+                <td>First Name</td>
+                <td><input type="text" name="fname" maxlength="50"></td>
+            </tr>
+            <tr>
+                <td>Last Name</td>
+                <td><input type="text" name="lname" maxlength="50"></td>
+            </tr>
+            <tr>
+                <td>Positon</td>
+                <td>
+                 <select name="Positon">
+                    <option value="SE">Select Position</option>
+                    <option value="AC">Accountant</option>
+                    <option value="RC">Receptionist</option>
+                    <option value="AD">Administrator</option>
+                    <option value="HR">Human Resources</option>
+                 </select>
+                </td>
+            </tr>
+            <!--Job Type to display Check Box-->
+            <tr>
+                <td>Job Type</td>
+                <td>
+                    <input type="radio" name="estatus" value="Employed">Employed
+                    <input type="radio" name="estatus" value="Unemployed">Unemployed
+                    <input type="radio" name="estatus" value="Student">Student
+                </td>
+            </tr>
+            <!--Form Text area to practice text fields-->
+        <tr>
+            <td>Additional Comment</td>
+            <td>
+                <textarea name="Comment" cols="45" rows="5"></textarea>
+            </td>
+        </tr>
+        <!--Submit and reset button area-->
+        <tr>
+            <td>
+                <input type="submit" name="submit" value="submit">
+                <input type="reset" name="reset" value="reset">
+            </td>
+        </tr>
+        </table>
+    </form>
+    <h1 class="boy">I am a boy</h1>
+    <p>I am a boy</p>
+    <h1 class="girl">I am a boy</h1>
+    <h1 id="students">Basit and Israel are Learning CSS</h1>
+    <div class="div1">
+        <p>I am a boy</p>
+    </div>
+</body>
+</html>
